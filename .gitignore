@@ -1,0 +1,9 @@
+# Ignorar cache local do banco de dados do zk
+.zk/
+
+# Se você por acaso abrir o diretório no PC com alguma ferramenta gráfica
+.DS_Store
+.obsidian/
+
+# Opcional: Se não quiser subir o arquivo de referências bruto para o Git remoto
+references.bib
